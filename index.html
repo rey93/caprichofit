@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semana 1 gratis: menú ahorrador | CaprichoFit</title>
+<meta name="description" content="Una semana de comidas con ingredientes básicos de súper y una sola lista de compra. Descarga el PDF gratis.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<style>
+:root{
+  --bg:#FBF6EE;
+  --green:#213E2E;
+  --muted:#4A6052;
+  --terracotta:#BF5734;
+  --terracotta-dark:#A44627;
+  --honey:#DFA654;
+  --honey-soft:#F6E4C1;
+  --card:#FFFDF9;
+  --line:#E4D8C4;
+}
+*{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;background:var(--bg);color:var(--green);font-family:"Avenir Next","Segoe UI",system-ui,sans-serif;line-height:1.55;font-size:1.05rem}
+main{max-width:36rem;margin:0 auto;padding:2.5rem 1.5rem 2rem;text-align:center}
+
+/* Cabecera de marca */
+.brand{padding-bottom:1.75rem;margin-bottom:2rem;border-bottom:1px solid var(--line)}
+.logo{width:6rem;height:6rem;object-fit:contain;margin:0 auto .5rem;display:block}
+.brand-name{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:1.8rem;font-weight:700;letter-spacing:-.05em}
+.brand-name span{color:var(--terracotta)}
+.tagline{margin:.15rem 0 0;color:var(--muted);font-size:.75rem;letter-spacing:.15em;text-transform:uppercase}
+
+/* Título */
+.eyebrow{display:flex;align-items:center;justify-content:center;gap:.65rem;color:var(--terracotta-dark);font-size:.75rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;margin:0 0 1rem}
+.eyebrow::before,.eyebrow::after{content:"";width:1.5rem;height:1px;background:var(--terracotta)}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:2.35rem;font-weight:500;line-height:1.12;margin:0 0 1.25rem;letter-spacing:-.035em;text-wrap:balance}
+.lead{color:var(--muted);margin:0 auto 1.75rem;max-width:29rem;line-height:1.7;font-size:1rem}
+
+/* Botón de descarga */
+.btn{display:flex;align-items:center;justify-content:center;gap:.7rem;min-height:56px;padding:1.05rem 1.25rem;border-radius:999px;background:var(--terracotta);color:#fff;font-weight:700;font-size:1rem;text-decoration:none;box-shadow:0 4px 0 #8e3f27;transition:background .18s ease,transform .18s ease}
+.btn:hover{background:var(--terracotta-dark);transform:translateY(-2px)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #8e3f27}
+.download-icon{width:1.2rem;height:1.2rem;flex-shrink:0}
+.chip{display:inline-block;margin:.9rem 0 2rem;padding:.25rem .85rem;border-radius:999px;background:var(--honey-soft);color:var(--green);font-size:.9rem;font-weight:600}
+
+/* Qué incluye */
+.card{text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:1.25rem 1.4rem;margin:0 0 1.75rem}
+.card h2{font-family:Georgia,"Times New Roman",serif;font-size:1.4rem;font-weight:500;margin:0 0 .75rem}
+.card ul{margin:0;padding-left:1.2rem}
+.card li{padding:.3rem 0;font-size:.95rem;color:var(--muted)}
+.card li::marker{color:var(--honey)}
+
+/* Pie */
+footer{padding-top:1.5rem;border-top:1px solid var(--line)}
+.tiktok{font-size:.95rem;color:var(--muted);margin:0}
+.tiktok a{color:var(--terracotta-dark);font-weight:700}
+.footer-note{font-size:.8rem;color:var(--muted);margin:.65rem 0 0}
+
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+
+@media(min-width:640px){
+  main{padding-top:3rem}
+  h1{font-size:3rem}
+  .card{padding:1.5rem 1.75rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .btn{transition:none}
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="brand">
+    <img class="logo" src="logo.png" width="480" height="480" onerror="this.hidden=true" alt="Logo de CaprichoFit: una manzana verde con una gota de miel">
+    <p class="brand-name">Capricho<span>Fit</span></p>
+    <p class="tagline">Comer mejor</p>
+  </header>
+
+  <p class="eyebrow">Tu menú · Semana 01</p>
+  <h1>Tu semana de comidas con una sola lista de compra</h1>
+  <p class="lead">Recetas con ingredientes básicos de súper que se repiten entre días, para comprar menos y que no te sobre nada.</p>
+
+  <!-- Deja semana-1.pdf en la misma carpeta que este archivo -->
+  <a class="btn" href="semana-1.pdf" download>
+    <svg class="download-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg>
+    Descargar la semana 1 (PDF)
+  </a>
+  <span class="chip">Gratis y sin registrarte</span>
+
+  <section class="card" aria-label="Qué incluye">
+    <h2>Qué hay dentro</h2>
+    <ul>
+      <li>La tabla de 7 días con comida y cena</li>
+      <li>La lista de compra de la semana</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p class="tiktok">Más tips en <a href="https://www.tiktok.com/@caprichofit">@caprichofit</a> en TikTok</p>
+    <p class="footer-note">Menos improvisar. Más disfrutar de la comida.</p>
+  </footer>
+</main>
+</body>
+</html>
