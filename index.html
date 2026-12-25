@@ -417,5 +417,19 @@ ml('account','2886960');
 </footer>
 
 <a class="mobile-cta" href="https://pay.hotmart.com/N109172755U" target="_blank" rel="noopener">Comprar el libro · 9,99 €</a>
+
+<script>
+// Aviso si se abre dentro de TikTok: su navegador interno bloquea el pago de Hotmart
+(function(){
+  var ua=navigator.userAgent||'';
+  if(/musical_ly|Bytedance|TikTok/i.test(ua)){
+    var d=document.createElement('div');
+    d.id='tiktok-aviso';
+    d.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;background:#213E2E;color:#FBF6EE;border-radius:16px;padding:16px 18px;font-size:15px;line-height:1.45;box-shadow:0 12px 32px rgba(0,0,0,.35)';
+    d.innerHTML='<strong>¿Vas a comprar o descargar la muestra?</strong><br>TikTok bloquea la página de pago dentro de su app. Toca los <strong>tres puntos (···)</strong> de arriba a la derecha y elige <strong>«Abrir en el navegador»</strong>. Ahí funciona todo.';
+    document.body.appendChild(d);
+  }
+})();
+</script>
 </body>
 </html>
