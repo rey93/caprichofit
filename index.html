@@ -172,6 +172,12 @@ document.addEventListener('click',function(e){
   if(a.href.indexOf('muestra-gratis.pdf')>-1){gtag('event','descargar_muestra_gratis',{event_category:'muestra',event_label:a.textContent.trim()});}
 });
 </script>
+<!-- MailerLite Universal -->
+<script>
+(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);},l=d.createElement(e),l.async=1,l.src=u,n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+ml('account','2886960');
+</script>
+<!-- End MailerLite Universal -->
 </head>
 <body>
 <header class="topbar">
@@ -204,7 +210,7 @@ document.addEventListener('click',function(e){
         </ul>
         <div class="actions">
           <a class="btn btn-primary" href="https://pay.hotmart.com/N109172755U" target="_blank" rel="noopener">Comprar el libro · 9,99 €</a>
-          <a class="btn btn-secondary" href="muestra-gratis.pdf" download>Descargar muestra gratis</a>
+          <a class="btn btn-secondary" href="#muestra">Muestra gratis por correo</a>
         </div>
         <p class="micro">Precio: <strong>9,99 €</strong>. Pago seguro y entrega digital inmediata mediante Hotmart.</p>
       </div>
@@ -341,9 +347,9 @@ document.addEventListener('click',function(e){
         <div>
           <span class="eyebrow" style="color:#F3C98B">Muestra gratuita</span>
           <h2>Prueba primero 5 recetas.</h2>
-          <p>La muestra incluye 2 wraps y 3 cenas con calorías, costes estimados, lista de compra y el mismo estilo del libro completo.</p>
+          <p>La muestra incluye 2 wraps y 3 cenas con calorías, costes estimados, lista de compra y el mismo estilo del libro completo. Déjame tu correo, confirma la suscripción y te la envío al momento.</p>
         </div>
-        <a class="btn" href="muestra-gratis.pdf" download>Descargar muestra gratis (PDF)</a>
+        <div style="min-width:min(360px,100%)"><div class="ml-embedded" data-form="CWgWdh"></div><p style="color:#DCE8DF;font-size:.85rem;margin:10px 0 0">Al suscribirte aceptas recibir correos de Capricho Fit. Baja en un clic cuando quieras.</p></div>
       </div>
     </div>
   </section>
